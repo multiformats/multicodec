@@ -246,6 +246,10 @@ slhdsa-shake-256s-priv,         key,            0x1326,         draft,      SLH-
 slhdsa-sha2-256f-priv,          key,            0x1327,         draft,      SLH-DSA-SHA2-256f private key; as specified by FIPS 205
 slhdsa-shake-256f-priv,         key,            0x1328,         draft,      SLH-DSA-SHAKE-256f private key; as specified by FIPS 205
 mlkem-768-x25519-priv,          key,            0x1329,         draft,      ML-KEM 768 with X25519 (X-Wing) private key
+mlkem-768-x25519-priv-seed,     key,            0x132a,         draft,      ML-KEM 768 with X25519 (X-Wing) private key seed
+mlkem-512-priv-seed,            key,            0x132b,         draft,      ML-KEM 512 private key seed; as specified by FIPS 203
+mlkem-768-priv-seed,            key,            0x132c,         draft,      ML-KEM 768 private key seed; as specified by FIPS 203
+mlkem-1024-priv-seed,           key,            0x132d,         draft,      ML-KEM 1024 private key seed; as specified by FIPS 203
 bip340-pub,                     key,            0x1340,         draft,      BIP340 public key
 bip340-priv,                    key,            0x1341,         draft,      BIP340 private key
 lamport-sha3-512-pub,           key,            0x1a14,         draft,      Lamport public key based on SHA3-512
