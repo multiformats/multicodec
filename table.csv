@@ -202,6 +202,8 @@ slhdsa-sha2-256s-pub,           key,            0x1228,         draft,      SLH-
 slhdsa-shake-256s-pub,          key,            0x1229,         draft,      SLH-DSA-SHAKE-256s public key; as specified by FIPS 205
 slhdsa-sha2-256f-pub,           key,            0x122a,         draft,      SLH-DSA-SHA2-256f public key; as specified by FIPS 205
 slhdsa-shake-256f-pub,          key,            0x122b,         draft,      SLH-DSA-SHAKE-256f public key; as specified by FIPS 205
+falcon-512-pub,                 key,            0x1230,         draft,      Falcon-512 public key (897 bytes); as specified by the Falcon round 3 submission v1.2 (not FN-DSA)
+falcon-1024-pub,                key,            0x1231,         draft,      Falcon-1024 public key (1793 bytes); as specified by the Falcon round 3 submission v1.2 (not FN-DSA)
 multisig,                       multiformat,    0x1239,         draft,      Digital signature multiformat
 multikey,                       multiformat,    0x123a,         draft,      Encryption key multiformat
 nonce,                          nonce,          0x123b,         draft,      Nonce random value
