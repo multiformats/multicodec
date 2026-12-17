@@ -62,9 +62,10 @@ def check(fname='table.csv'):
 
                 # Check codes are ascending
                 ooo = code < lastCode
+                previousCode = lastCode
                 lastCode = code
                 if ooo:
-                    raise CheckError(f"code {code} is out of order, previous code was {lastCode}")
+                    raise CheckError(f"code {code} is out of order, previous code was {previousCode}")
 
                 # Finally, check for duplicates
 
