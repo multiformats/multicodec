@@ -17,6 +17,10 @@ def check(fname='table.csv'):
         lastCode = -1
         for line, row in enumerate(tablereader):
             try:
+                # Check for invalid rows
+                if len(row) != 5:
+                    raise CheckError(f"expected 5 items, got {len(row)}")
+
                 # Check the padding of each column
                 offset = 0
                 for col, item in enumerate(row):
@@ -35,10 +39,6 @@ def check(fname='table.csv'):
                 # Skip the header
                 if line == 0:
                     continue
-
-                # Check for invalid rows
-                if len(row) != 5:
-                    raise CheckError(f"expected 4 items, got {len(row)}")
 
                 [name, _, code, _, _] = row
 
