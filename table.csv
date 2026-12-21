@@ -275,11 +275,6 @@ aes-gcm-256,                    encryption,     0x2000,         draft,      AES 
 gip-recovery-policy-stark-v0,   zkproof,        0x2100,         draft,      GIP recovery-policy STARK proof v0 (recovery authorization; hash-based STARK over a fixed recovery-policy AIR)
 gip-recovery-hybrid-stark-v1,   zkproof,        0x2101,         draft,      GIP recovery-policy hybrid STARK proof v1 (recovery authorization)
 gip-key-history-stark-v1,       zkproof,        0x2102,         draft,      GIP identity key-history hash-based STARK proof v1
-gip-lattice-sd-opening-v0,      zkproof,        0x2110,         draft,      GIP lattice selective-disclosure opening proof v0 (one hidden attribute; BLNS-style anonymous credential presentation)
-gip-lattice-sd-amortised-v0,    zkproof,        0x2111,         draft,      GIP lattice selective-disclosure amortised proof v0 (aggregate over several hidden attributes)
-gip-lattice-blind-issuance-v0,  zkproof,        0x2112,         draft,      GIP lattice blind-issuance proof v0 (anonymous credential issuance)
-gip-lattice-token-spend-v0,     zkproof,        0x2113,         draft,      GIP lattice anonymous rate-limited token spending proof v0
-gip-lattice-pvtn-membership-v0, zkproof,        0x2114,         draft,      GIP lattice private-membership proof v0 (proof of personhood attestation)
 gip-zkm-babybear-poseidon2-v0,  zkproof,        0x2120,         draft,      GIP zero-knowledge group-membership proof v0 (BabyBear field with Poseidon2 and FRI)
 gip-zkm-gfp2-m31-poseidon-v0,   zkproof,        0x2121,         draft,      GIP zero-knowledge group-membership proof v0 (GF(p^2) over Mersenne31 with Poseidon and FRI)
 gip-zkm-circle-m31-v0,          zkproof,        0x2122,         draft,      GIP zero-knowledge group-membership proof v0 (circle STARK over Mersenne31)
