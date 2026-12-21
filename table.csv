@@ -272,6 +272,17 @@ lamport-sha3-256-sig-share,     multisig,       0x1a56,         draft,      Lamp
 kt-128,                         multihash,      0x1d01,         draft,      KangarooTwelve KT128 extendable-output hash function (XOF) as defined in RFC 9861
 kt-256,                         multihash,      0x1d02,         draft,      KangarooTwelve KT256 extendable-output hash function (XOF) as defined in RFC 9861
 aes-gcm-256,                    encryption,     0x2000,         draft,      AES Galois/Counter Mode with 256-bit key and 12-byte IV
+gip-recovery-policy-stark-v0,   zkproof,        0x2100,         draft,      GIP recovery-policy STARK proof v0 (recovery authorization; hash-based STARK over a fixed recovery-policy AIR)
+gip-recovery-hybrid-stark-v1,   zkproof,        0x2101,         draft,      GIP recovery-policy hybrid STARK proof v1 (recovery authorization)
+gip-key-history-stark-v1,       zkproof,        0x2102,         draft,      GIP identity key-history hash-based STARK proof v1
+gip-lattice-sd-opening-v0,      zkproof,        0x2110,         draft,      GIP lattice selective-disclosure opening proof v0 (one hidden attribute; BLNS-style anonymous credential presentation)
+gip-lattice-sd-amortised-v0,    zkproof,        0x2111,         draft,      GIP lattice selective-disclosure amortised proof v0 (aggregate over several hidden attributes)
+gip-lattice-blind-issuance-v0,  zkproof,        0x2112,         draft,      GIP lattice blind-issuance proof v0 (anonymous credential issuance)
+gip-lattice-token-spend-v0,     zkproof,        0x2113,         draft,      GIP lattice anonymous rate-limited token spending proof v0
+gip-lattice-pvtn-membership-v0, zkproof,        0x2114,         draft,      GIP lattice private-membership proof v0 (proof of personhood attestation)
+gip-zkm-babybear-poseidon2-v0,  zkproof,        0x2120,         draft,      GIP zero-knowledge group-membership proof v0 (BabyBear field with Poseidon2 and FRI)
+gip-zkm-gfp2-m31-poseidon-v0,   zkproof,        0x2121,         draft,      GIP zero-knowledge group-membership proof v0 (GF(p^2) over Mersenne31 with Poseidon and FRI)
+gip-zkm-circle-m31-v0,          zkproof,        0x2122,         draft,      GIP zero-knowledge group-membership proof v0 (circle STARK over Mersenne31)
 ech,                            multiaddr,      0x2679,         draft,      ECHConfigList as defined in RFC 9849 (0x2679 == 9849). See the multiaddr repo for more details.
 silverpine,                     multiaddr,      0x3f42,         draft,      Experimental QUIC over yggdrasil and ironwood routing protocol
 sm3-256,                        multihash,      0x534d,         draft,
