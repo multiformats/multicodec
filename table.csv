@@ -190,8 +190,6 @@ mlkem-768-x25519-pub,           key,            0x120e,         draft,      ML-K
 mldsa-44-pub,                   key,            0x1210,         draft,      ML-DSA 44 public key; as specified by FIPS 204
 mldsa-65-pub,                   key,            0x1211,         draft,      ML-DSA 65 public key; as specified by FIPS 204
 mldsa-87-pub,                   key,            0x1212,         draft,      ML-DSA 87 public key; as specified by FIPS 204
-fndsa-512-pub,                  key,            0x1213,         draft,      FN-DSA-512 (Falcon-512) public key; as specified by FIPS 206 (draft)
-fndsa-1024-pub,                 key,            0x1214,         draft,      FN-DSA-1024 (Falcon-1024) public key; as specified by FIPS 206 (draft)
 mayo-2-pub,                     key,            0x1215,         draft,      MAYO-2 public key; as specified by the MAYO submission to the NIST additional digital signature schemes process
 slhdsa-sha2-128s-pub,           key,            0x1220,         draft,      SLH-DSA-SHA2-128s public key; as specified by FIPS 205
 slhdsa-shake-128s-pub,          key,            0x1221,         draft,      SLH-DSA-SHAKE-128s public key; as specified by FIPS 205
