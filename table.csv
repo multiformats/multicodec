@@ -279,7 +279,6 @@ kt-256,                         multihash,      0x1d02,         draft,      Kang
 aes-gcm-256,                    encryption,     0x2000,         draft,      AES Galois/Counter Mode with 256-bit key and 12-byte IV
 saturnin-256,                   encryption,     0x2001,         draft,      Saturnin authenticated encryption with 256-bit key and 256-bit tag; as specified by the Saturnin submission to NIST lightweight cryptography round 2
 aegis-256,                      encryption,     0x2002,         draft,      AEGIS-256 authenticated encryption with 256-bit key; as specified by RFC 10032 (IRTF CFRG Informational)
-turboshake-duplex-256,          encryption,     0x2003,         draft,      Keyed-duplex authenticated encryption with 256-bit key on the TurboSHAKE (Keccak-p[1600] with 12 rounds) permutation; permutation as specified by RFC 9861
 ech,                            multiaddr,      0x2679,         draft,      ECHConfigList as defined in RFC 9849 (0x2679 == 9849). See the multiaddr repo for more details.
 silverpine,                     multiaddr,      0x3f42,         draft,      Experimental QUIC over yggdrasil and ironwood routing protocol
 sm3-256,                        multihash,      0x534d,         draft,
