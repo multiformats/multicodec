@@ -190,6 +190,9 @@ mlkem-768-x25519-pub,           key,            0x120e,         draft,      ML-K
 mldsa-44-pub,                   key,            0x1210,         draft,      ML-DSA 44 public key; as specified by FIPS 204
 mldsa-65-pub,                   key,            0x1211,         draft,      ML-DSA 65 public key; as specified by FIPS 204
 mldsa-87-pub,                   key,            0x1212,         draft,      ML-DSA 87 public key; as specified by FIPS 204
+fndsa-512-pub,                  key,            0x1213,         draft,      FN-DSA-512 (Falcon-512) public key; as specified by FIPS 206 (draft)
+fndsa-1024-pub,                 key,            0x1214,         draft,      FN-DSA-1024 (Falcon-1024) public key; as specified by FIPS 206 (draft)
+mayo-2-pub,                     key,            0x1215,         draft,      MAYO-2 public key; as specified by the MAYO submission to the NIST additional digital signature schemes process
 slhdsa-sha2-128s-pub,           key,            0x1220,         draft,      SLH-DSA-SHA2-128s public key; as specified by FIPS 205
 slhdsa-shake-128s-pub,          key,            0x1221,         draft,      SLH-DSA-SHAKE-128s public key; as specified by FIPS 205
 slhdsa-sha2-128f-pub,           key,            0x1222,         draft,      SLH-DSA-SHA2-128f public key; as specified by FIPS 205
@@ -202,6 +205,10 @@ slhdsa-sha2-256s-pub,           key,            0x1228,         draft,      SLH-
 slhdsa-shake-256s-pub,          key,            0x1229,         draft,      SLH-DSA-SHAKE-256s public key; as specified by FIPS 205
 slhdsa-sha2-256f-pub,           key,            0x122a,         draft,      SLH-DSA-SHA2-256f public key; as specified by FIPS 205
 slhdsa-shake-256f-pub,          key,            0x122b,         draft,      SLH-DSA-SHAKE-256f public key; as specified by FIPS 205
+hqc-128-pub,                    key,            0x122c,         draft,      HQC-128 public key; as specified by the HQC specification (NIST PQC round 4)
+hqc-192-pub,                    key,            0x122d,         draft,      HQC-192 public key; as specified by the HQC specification (NIST PQC round 4)
+hqc-256-pub,                    key,            0x122e,         draft,      HQC-256 public key; as specified by the HQC specification (NIST PQC round 4)
+mceliece-6960119-pub,           key,            0x122f,         draft,      Classic McEliece 6960119 public key; as specified by the Classic McEliece submission (NIST PQC round 4)
 multisig,                       multiformat,    0x1239,         draft,      Digital signature multiformat
 multikey,                       multiformat,    0x123a,         draft,      Encryption key multiformat
 nonce,                          nonce,          0x123b,         draft,      Nonce random value
@@ -270,6 +277,9 @@ lamport-sha3-256-sig-share,     multisig,       0x1a56,         draft,      Lamp
 kt-128,                         multihash,      0x1d01,         draft,      KangarooTwelve KT128 extendable-output hash function (XOF) as defined in RFC 9861
 kt-256,                         multihash,      0x1d02,         draft,      KangarooTwelve KT256 extendable-output hash function (XOF) as defined in RFC 9861
 aes-gcm-256,                    encryption,     0x2000,         draft,      AES Galois/Counter Mode with 256-bit key and 12-byte IV
+saturnin-256,                   encryption,     0x2001,         draft,      Saturnin authenticated encryption with 256-bit key and 256-bit tag; as specified by the Saturnin submission to NIST lightweight cryptography round 2
+aegis-256,                      encryption,     0x2002,         draft,      AEGIS-256 authenticated encryption with 256-bit key; as specified by RFC 10032 (IRTF CFRG Informational)
+turboshake-duplex-256,          encryption,     0x2003,         draft,      Keyed-duplex authenticated encryption with 256-bit key on the TurboSHAKE (Keccak-p[1600] with 12 rounds) permutation; permutation as specified by RFC 9861
 ech,                            multiaddr,      0x2679,         draft,      ECHConfigList as defined in RFC 9849 (0x2679 == 9849). See the multiaddr repo for more details.
 silverpine,                     multiaddr,      0x3f42,         draft,      Experimental QUIC over yggdrasil and ironwood routing protocol
 sm3-256,                        multihash,      0x534d,         draft,
