@@ -88,7 +88,7 @@ def check(fname='table.csv'):
                     )
             except CheckError as e:
                 success = False
-                print(f"row {line}: {e}", file=sys.stderr)
+                print(f"line {tablereader.line_num}: {e}", file=sys.stderr)
 
     return success
 
